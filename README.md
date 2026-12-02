@@ -24,10 +24,6 @@
   <em>Standard event-driven microservices architecture I design and implement for high-load systems (Go/NestJS, PostgreSQL, Redis, BullMQ/RabbitMQ).</em>
 </p>
 
-<div align="center">
-  <sub><code>Golang</code> · <code>TypeScript</code> · <code>Python</code> · <code>NestJS</code> · <code>FastAPI</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>Kong API Gateway</code> · <code>BullMQ</code> · <code>Docker</code> · <code>Linux</code></sub>
-</div>
-
 ---
 
 ### 🛠 Core Technical Stack
